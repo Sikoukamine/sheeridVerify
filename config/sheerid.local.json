@@ -1,0 +1,25 @@
+{
+  "app": "sheerid",
+  "url": "https://my.sheerid.com",
+  "polling": {
+    "intervalMs": 3000
+  },
+  "document": {
+    "url": "https://example.com"
+  },
+  "browser": {
+    "headless": true
+  },
+  "timeouts": {
+    "apiMs": 20000
+  },
+  "data": {
+    "country": "",
+    "organization": {
+      "name": "",
+      "optionText": "",
+      "emailDomain": "example.edu"
+    }
+  },
+  "proxies": null
+}
