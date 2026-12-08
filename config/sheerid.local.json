@@ -1,6 +1,6 @@
 {
   "app": "sheerid",
-  "url": "https://my.sheerid.com",
+  "url": "https://services.sheerid.com/verify/67c8c14f5f17a83b745e3f82/?verificationId=6b135fc92c9ce137fa1007b8&redirectUrl=https%3A%2F%2Fone.google.com%2Fu%2F1%2Fai-student%3Fsc%3DCi0SKwopCidnMS5wbGF5LmhlbGl1bS5zdHVkZW50Om1vbnRobHk6ZWZ0LTEybW8iAhABQgIBAmoVMTE1NDQ4MTc3MzM2MjEzOTQ1OTY1&authuser=1",
   "polling": {
     "intervalMs": 3000
   },
